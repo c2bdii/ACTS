@@ -260,6 +260,7 @@ TrackFindingAlgorithm::TrackFindingAlgorithm(
     Config config, std::unique_ptr<const Acts::Logger> logger)
     : IAlgorithm("TrackFindingAlgorithm", std::move(logger)),
       m_cfg(std::move(config)) {
+std::cout << "\n\nHello Nigel!!!\n\n";
   if (m_cfg.inputMeasurements.empty()) {
     throw std::invalid_argument("Missing measurements input collection");
   }

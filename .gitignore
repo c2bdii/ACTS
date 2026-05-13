@@ -1,6 +1,9 @@
 installed
 *~*
 ._*
+*.bak
+*.rec
+*.old
 #cmt
 cmt/*.sh
 cmt/Make*

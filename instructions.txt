@@ -1,0 +1,6 @@
+setupATLAS -c el9
+source /cvmfs/sft.cern.ch/lcg/views/LCG_108/x86_64-el9-gcc15-opt/setup.sh
+source ~/git/ACTS/build/this_acts_withdeps.sh
+source ~/.bash_login
+source ~/git/ACTS/myBuild.sh
+cd ~/my/atlas/ACTS

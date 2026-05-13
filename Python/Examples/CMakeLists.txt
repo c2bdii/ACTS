@@ -98,6 +98,7 @@ target_sources(
         src/TrackFitting.cpp
         src/TruthTracking.cpp
         src/HelloWorld.cpp
+        src/TrackingHunch.cpp
         src/Vertexing.cpp
         src/Input.cpp
         src/Output.cpp
@@ -143,6 +144,7 @@ target_link_libraries(
         Acts::ExamplesTrackFitting
         Acts::ExamplesTruthTracking
         Acts::ExamplesHelloWorld
+        Acts::ExamplesTrackingHunch
         Acts::ExamplesVertexing
         Acts::ExamplesPrinters
         Acts::PythonUtilities

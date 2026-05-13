@@ -19,7 +19,7 @@ HelloLoggerAlgorithm::HelloLoggerAlgorithm(
     : IAlgorithm("HelloLogger", std::move(logger)) {}
 
 ProcessCode HelloLoggerAlgorithm::execute(const AlgorithmContext& ctx) const {
-  ACTS_INFO(" Hello World! (from event=" << ctx.eventNumber);
+  ACTS_INFO(" Hello World of Nigel! (from event number " << ctx.eventNumber);
   ACTS_DEBUG("  - that's an ACTS_DEBUG message");
   ACTS_VERBOSE("  - that's an ACTS_VERBOSE message");
   return ProcessCode::SUCCESS;
