@@ -27,6 +27,7 @@ void addTrackFitting(py::module& mex);
 void addTrackFinding(py::module& mex);
 void addTruthTracking(py::module& mex);
 void addHelloWorld(py::module& mex);
+void addTrackingHunch(py::module& mex);
 void addVertexing(py::module& mex);
 void addObj(py::module& mex);
 void addInput(py::module& mex);
@@ -51,6 +52,7 @@ PYBIND11_MODULE(ActsExamplesPythonBindings, mex) {
   addTrackFinding(mex);
   addTruthTracking(mex);
   addHelloWorld(mex);
+  addTrackingHunch(mex);
   addVertexing(mex);
   addObj(mex);
   addInput(mex);

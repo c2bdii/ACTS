@@ -6,6 +6,6 @@ cmake --preset=gitlab-ci-lcg .. -DACTS_BUILD_ODD=ON -DACTS_BUILD_EXAMPLES_PYTHON
   -DACTS_BUILD_UNITTESTS=OFF -DACTS_BUILD_FATRAS=ON -DACTS_BUILD_PLUGIN_JSON=OFF -DACTS_BUILD_PLUGIN_DD4HEP=ON
 # Now do the make:
 cmake --build . -- -j 7
-cmake --build . -t ActsPythonBindings -- -j 7
-#cmake --build . --target docs -- -j 7
+# Not needed? cmake --build . -t ActsPythonBindings -- -j 7
+# Only for documentation: cmake --build . --target docs -- -j 7
 
